@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dharmik Ghanshyambhai Solanki - Resume</title>
+    <style>
+        :root {
+            --primary-color: #2c3e50;
+            --accent-color: #2980b9;
+            --text-color: #333;
+            --light-text: #666;
+            --bg-color: #f4f4f4;
+            --container-bg: #ffffff;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+            padding: 20px;
+        }
+
+        .resume-container {
+            max-width: 850px;
+            margin: 0 auto;
+            background-color: var(--container-bg);
+            padding: 40px;
+            box-shadow: 0 0 15px rgba(0,0,0,0.1);
+        }
+
+        /* Header Section */
+        header {
+            text-align: center;
+            border-bottom: 2px solid var(--primary-color);
+            padding-bottom: 20px;
+            margin-bottom: 25px;
+        }
+
+        h1 {
+            color: var(--primary-color);
+            font-size: 28px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 10px;
+        }
+
+        .contact-info {
+            font-size: 14px;
+            color: var(--text-color);
+            margin-bottom: 10px;
+        }
+
+        .contact-info a {
+            color: var(--accent-color);
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        .social-links {
+            font-size: 14px;
+            margin-top: 8px;
+        }
+
+        .social-links a {
+            color: var(--accent-color);
+            text-decoration: none;
+            margin: 0 8px;
+            font-weight: 500;
+        }
+        
+        .social-links a:hover {
+            text-decoration: underline;
+        }
+
+        /* Section Styling */
+        section {
+            margin-bottom: 25px;
+        }
+
+        h2 {
+            color: var(--primary-color);
+            font-size: 18px;
+            text-transform: uppercase;
+            border-bottom: 1px solid #ddd;
+            padding-bottom: 5px;
+            margin-bottom: 15px;
+        }
+
+        p {
+            margin-bottom: 10px;
+            font-size: 14px;
+            text-align: justify;
+        }
+
+        /* Skills Section */
+        .skills-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 8px;
+        }
+
+        .skill-item {
+            font-size: 14px;
+        }
+
+        .skill-category {
+            font-weight: bold;
+            color: var(--primary-color);
+        }
+
+        /* Experience & Projects */
+        .job-header, .project-header, .edu-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            margin-bottom: 5px;
+        }
+
+        .job-title {
+            font-weight: bold;
+            font-size: 16px;
+            color: var(--text-color);
+        }
+
+        .company-name {
+            font-style: italic;
+            color: var(--primary-color);
+        }
+
+        .date {
+            font-size: 13px;
+            color: var(--light-text);
+            font-weight: 600;
+        }
+
+        ul {
+            list-style-type: disc;
+            margin-left: 20px;
+            font-size: 14px;
+        }
+
+        li {
+            margin-bottom: 6px;
+        }
+        
+        /* Highlight for specific projects within job */
+        .sub-project {
+            margin-top: 8px;
+            padding-left: 0;
+        }
+        
+        .sub-project strong {
+            color: var(--accent-color);
+        }
+
+        /* Links in body */
+        .content-link {
+            color: var(--accent-color);
+            text-decoration: none;
+        }
+        .content-link:hover {
+            text-decoration: underline;
+        }
+
+        /* Print Settings */
+        @media print {
+            body {
+                background-color: white;
+                padding: 0;
+            }
+            .resume-container {
+                box-shadow: none;
+                padding: 0;
+                width: 100%;
+                max-width: 100%;
+            }
+            a {
+                color: #000;
+                text-decoration: none;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="resume-container">
+        <!-- Header -->
+        <header>
+            <h1>Dharmik Ghanshyambhai Solanki</h1>
+            <div class="contact-info">
+                <a href="mailto:dharmiksg7@gmail.com">dharmiksg7@gmail.com</a> | 
+                (+91) 9265597735
+            </div>
+            <div class="social-links">
+                <!-- Using FontAwesome icons or text labels for cleaner look -->
+                <a href="https://www.instagram.com/debugging_dost/" target="_blank">Instagram: @debugging_dost</a> |
+                <a href="https://github.com/dharmik-solanki-g" target="_blank">GitHub: dharmik-solanki-g</a> |
+                <a href="https://linkedin.com/in/dharmik-solanki-g" target="_blank">LinkedIn: dharmik-solanki-g</a>
+            </div>
+        </header>
+
+        <!-- Profile Summary -->
+        <section>
+            <h2>Profile Summary</h2>
+            <p>
+                Results-driven AI/ML Engineer with a proven record of delivering advanced AI-powered solutions in production environments. Skilled in large language model fine-tuning, multi-agent system orchestration, and AI-driven automation for complex, high-impact workflows. Recognized by company leadership for exceptional technical expertise—personally reached out to and recruited by CEOs of two companies for strategic AI roles. Currently leading the entire AI/ML department at Acrements Ventures Pvt Ltd and serving as Head Product Engineer for their flagship PropTech product, Doorlyst.
+            </p>
+        </section>
+
+        <!-- Technical Expertise -->
+        <section>
+            <h2>Technical Expertise</h2>
+            <div class="skills-grid">
+                <div class="skill-item"><span class="skill-category">Programming Languages:</span> Python, JavaScript, HTML, CSS, C, C++</div>
+                <div class="skill-item"><span class="skill-category">AI/ML & Computer Vision:</span> OpenCV, MediaPipe, TensorFlow, NumPy, Pandas, Matplotlib, Scikit-learn</div>
+                <div class="skill-item"><span class="skill-category">LLM & AI Agent Development:</span> LangChain, LangGraph, LoRA/QLoRA Fine-tuning, RAG Pipelines, Advanced Prompt Engineering, MCP Servers</div>
+                <div class="skill-item"><span class="skill-category">Development Tools:</span> Streamlit, Firebase, Node.js, Git, GitHub, Cursor IDE, GitHub Copilot</div>
+                <div class="skill-item"><span class="skill-category">APIs & Integration:</span> OpenRouter API, Google APIs (Sheets, Slides, Drive, Gmail, YouTube, Maps)</div>
+                <div class="skill-item"><span class="skill-category">AI Platforms:</span> GPT-4/o, Claude AI, DeepSeek, Bolt, Make, n8n, HuggingFace Transformers</div>
+                <div class="skill-item"><span class="skill-category">Design & Visualization:</span> Manim, Figma, Canva, Webhooks</div>
+            </div>
+        </section>
+
+        <!-- Professional Experience -->
+        <section>
+            <h2>Professional Experience</h2>
+
+            <!-- Role 1 -->
+            <div class="job-block">
+                <div class="job-header">
+                    <div>
+                        <span class="job-title">Head of AI/ML Department & AI/ML Engineer</span> | 
+                        <span class="company-name"><a href="https://www.acrements.com" class="content-link">Acrements Ventures Pvt Ltd</a></span>
+                    </div>
+                    <span class="date">Jul 2025 – Present</span>
+                </div>
+                <ul>
+                    <li>Leading the complete AI/ML division, overseeing project pipelines, R&D initiatives, and deployment strategies, with direct reporting to the CEO.</li>
+                    <li>Architecting and deploying AI automation agents using LangGraph and LangChain to handle multi-step decision-making workflows at scale.</li>
+                    <li>Fine-tuning LLMs with LoRA/QLoRA techniques to achieve domain-specific excellence while reducing operational inference costs.</li>
+                    
+                    <!-- Doorlyst Section -->
+                    <li class="sub-project"><strong>Head Product Engineer, <a href="https://www.doorlyst.ai/" class="content-link">Doorlyst.ai</a> (Internal Startup):</strong>
+                        <ul>
+                            <li>Spearheaded the full-stack development of the <strong>Doorlyst</strong> platform—from database schema design and backend architecture to frontend visualization—serving as the technical lead for this PropTech solution.</li>
+                            <li>Engineered a sophisticated <strong>AI-driven Property Matcher</strong> used by broker teams to analyze client requirements and automatically recommend the most suitable properties with high precision.</li>
+                            <li>Orchestrated complex data pipelines handling data retrieval, cleaning, and real-time processing to ensure accurate listings for brokers and clients.</li>
+                            <li>Designed the core system architecture enabling seamless connectivity between developers, brokers, and clients, streamlining the real estate sales lifecycle.</li>
+                        </ul>
+                    </li>
+                    
+                    <li style="margin-top:8px;">Designing and implementing enterprise-grade RAG pipelines for semantic document search, contextual Q&A, and knowledge base augmentation.</li>
+                    <li>Creating multi-agent orchestration integrating OpenAI, Claude, and DeepSeek APIs to solve high-complexity problems in near real-time.</li>
+                </ul>
+            </div>
+            <br>
+            <!-- Role 2 -->
+            <div class="job-block">
+                <div class="job-header">
+                    <div>
+                        <span class="job-title">AI/ML Developer Intern</span> | 
+                        <span class="company-name"><a href="https://howbee.com" class="content-link">HowBee Technologies</a></span>
+                    </div>
+                    <span class="date">May 2024 – Apr 2025</span>
+                </div>
+                <ul>
+                    <li>Personally recruited by the CEO for a high-impact AI/ML internship to develop production-level computer vision applications.</li>
+                    <li>Led the development of a real-time yoga pose detection system combining MediaPipe and OpenCV with posture classification models for precise biomechanical analysis.</li>
+                    <li>Built a responsive fitness dashboard from Figma designs, ensuring cross-platform compatibility and optimized load times.</li>
+                    <li>Integrated backend data logging with Google Sheets for real-time analytics and progress tracking, enabling automated performance reports.</li>
+                    <li>Authored detailed technical documentation, architecture diagrams, and optimization guidelines.</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Key Projects -->
+        <section>
+            <h2>Key Projects</h2>
+            
+            <div style="margin-bottom: 15px;">
+                <div class="project-header">
+                    <span class="job-title"><a href="https://github.com/Dharmik-Solanki-G/Cursor-for-2D-Animator" class="content-link">Cursor for 2D Animation</a></span>
+                    <span class="date"><a href="https://cursor-for-2d-animator.onrender.com" class="content-link">Live Demo</a></span>
+                </div>
+                <p>
+                    Built an advanced educational animation system that transforms natural language prompts into mathematical visualizations using Manim. Integrated DeepSeek R1 via OpenRouter API with custom prompt engineering and auto-generated Python scripts to handle complex mathematical and geometric constructs.
+                </p>
+            </div>
+
+            <div style="margin-bottom: 15px;">
+                <div class="project-header">
+                    <span class="job-title"><a href="https://github.com/Dharmik-Solanki-G/Stock-Market-Analyzer-AI-Agent" class="content-link">Elite Trading Analyzer</a></span>
+                </div>
+                <p>
+                    Designed a professional-grade trading assistant using Streamlit, yFinance, Plotly, and HuggingFace FinBERT models for sentiment analysis. Combined EMA/RSI/MACD technical indicators with real-time financial news to produce AI-driven trading signals. Integrated DeepSeek via OpenRouter for natural language market summaries, with Google Sheets logging for analytics.
+                </p>
+            </div>
+
+            <div>
+                <div class="project-header">
+                    <span class="job-title"><a href="https://github.com/Dharmik-Solanki-G/virtual-dressing-room" class="content-link">Virtual Dressing Room</a></span>
+                </div>
+                <p>
+                    Engineered a cutting-edge virtual try-on system leveraging MediaPipe for human pose estimation and OpenCV for advanced garment overlay alignment. Achieved realistic fabric draping effects with optimized transformation algorithms, enabling seamless e-commerce integration.
+                </p>
+            </div>
+        </section>
+
+        <!-- Leadership & Achievements -->
+        <section>
+            <h2>Leadership & Recognition</h2>
+            <ul>
+                <li>Currently Head of AI/ML Department at Acrements Ventures Pvt Ltd, directly reporting to the CEO.</li>
+                <li>Personally approached and recruited by CEOs of both Acrements Ventures Pvt Ltd and HowBee Technologies for AI leadership roles.</li>
+                <li><strong>Team Leader, Smart India Hackathon 2024:</strong> Only college team selected at national level.</li>
+                <li>Delivered AI tools and products impacting over <strong>1M+ social media users</strong>.</li>
+                <li>Pioneered rapid AI prototyping and complex automation workflows for real-world applications.</li>
+                <li>Head of AI/ML — Invited by V. B. Shah Institute of Management to deliver an <strong>AI/ML seminar;</strong> recognized for institutional leadership, applied AI expertise, and cross-college collaboration.</li>
+            </ul>
+        </section>
+
+        <!-- Education -->
+        <section>
+            <h2>Education</h2>
+            <div class="edu-header">
+                <span class="job-title">Bachelor of Computer Applications (BCA)</span>
+                <span class="date">CGPA: 8.1/10 (4th Sem)</span>
+            </div>
+            <div style="margin-bottom: 10px;">
+                <span class="company-name">Sutex Bank College of Computer Applications & Science</span>
+            </div>
+            
+            <div class="edu-header">
+                <span class="job-title">Higher Secondary (XII - GSHSEB)</span>
+                <span class="date">March 2023</span>
+            </div>
+            <div>
+                Percentage: 78.00%
+            </div>
+        </section>
+
+        <!-- Interests -->
+        <section>
+            <h2>Interests</h2>
+            <p>Photography, Videography, Content Creation, Music (Singing), Rapid AI Prototyping</p>
+        </section>
+
+    </div>
+
+</body>
+</html>

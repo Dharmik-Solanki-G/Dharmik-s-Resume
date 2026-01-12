@@ -1,0 +1,4 @@
+# CODEOWNERS file to request review/ownership for critical files.
+# This assigns `@Dharmik-Solanki-G` as owner for the main resume files.
+/index.html @Dharmik-Solanki-G
+/README.md @Dharmik-Solanki-G
